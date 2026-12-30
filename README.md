@@ -58,13 +58,15 @@ The upside is that this makes everything private and local.
 ## Was this made with AI?
 Yes. But don't worry - I'm ashamed of it. Here's why I think I'm still worthy of love:
 I created this tool with myself as the sole intended customer. I will never make money from it. I only posted it here in case it might help someone else, too. 
-We all have mixed feelings about AI, and I'm trying to be mindful of my usage and reliance on it. Personally, I don't like how it came about, and I feel just a little bit dumber every time I submit a prompt. 
+We all have mixed feelings about AI, and I'm trying to be mindful of my usage and reliance on it.
+
 For what it's worth - while creating this application, I gave the AI zero creative control. I precisely directed each feature and detail, down to how much hue/saturation/lightness should change between linked nodes. I created the favicon art in Inkscape, my favorite ([open-source](https://gitlab.com/inkscape/inkscape)) vector drawing tool. The AI allowed this project to come together - not just quickly, but at all. I reviewed all the code, and where I knew how to make a change I'd do it myself. 
 
 So, that's your disclaimer. 
 
 ## Want to support me?
 Don't. 
+
 Now scram - give that money to your favorite Wikimedia Foundation.
 
 ## License
